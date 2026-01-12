@@ -1,0 +1,13 @@
+/vendor/
+/node_modules/
+/.env
+*.log
+.vscode/
+.idea/
+
+# database & local config
+dbcon.php
+
+# test files
+test_db.php
+debug_orders.php
